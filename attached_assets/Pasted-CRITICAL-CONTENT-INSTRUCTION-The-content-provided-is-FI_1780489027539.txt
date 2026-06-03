@@ -1,0 +1,287 @@
+CRITICAL CONTENT INSTRUCTION
+
+The content provided is FINAL.
+
+DO NOT:
+
+❌ Rewrite content
+❌ Shorten content
+❌ Add marketing copy
+❌ Remove sections
+❌ Change headings
+❌ Change statistics
+❌ Change feature descriptions
+❌ Change FAQ content
+❌ Generate new content
+
+USE THE EXACT CONTENT PROVIDED BELOW WORD-FOR-WORD.
+
+Only redesign the presentation, layout, storytelling, interactions, animations, SVGs, and visual experience.
+
+The goal is to transform the way the content is experienced, not the content itself. All text, numbers, headings, sections, CTAs, metrics, FAQs, and descriptions must remain exactly as provided.
+
+DESIGN & ANIMATION REQUIREMENTS
+
+Create an Awwwards-level interactive website experience using the existing content only.
+
+White Background Theme.
+
+Brand Colors:
+
+Yellow from attached logo
+White backgrounds
+Black typography
+Light gray surfaces
+Premium shadows and glass effects
+GSAP-FIRST WEBSITE
+
+Use GSAP extensively.
+
+Required:
+
+GSAP ScrollTrigger
+GSAP MotionPathPlugin
+GSAP DrawSVGPlugin
+GSAP SplitText
+GSAP ScrollSmoother
+GSAP Observer
+GSAP Timeline animations
+
+Every section should have motion.
+
+No static sections.
+
+HERO EXPERIENCE
+
+Keep the exact content:
+
+"The Platform Where Learning Becomes Capability."
+
+Present it as a fullscreen interactive experience.
+
+Animation Ideas:
+
+SVG neural network draws itself
+Learning particles move through pathways
+AI nodes connect dynamically
+Words animate individually
+Background SVG responds to mouse movement
+Scroll reveals the next section
+CONTENT PRESENTATION RULE
+
+Do not present sections as normal blocks.
+
+Transform each content section into an interactive experience.
+
+Examples:
+
+THE LEARNING GAP
+
+Use the exact content.
+
+Create a scroll-driven comparison where:
+
+Traditional Learning → left side
+
+Upskilled → right side
+
+Animated SVG pathways connect knowledge to capability.
+
+THE LEARNING EXPERIENCE
+
+Keep:
+
+Learn → Practice → Apply → Succeed
+
+Create a pinned GSAP storytelling sequence.
+
+Each step occupies a full viewport.
+
+As users scroll:
+
+01 Learn
+
+Knowledge particles appear.
+
+02 Practice
+
+Particles become skills.
+
+03 Apply
+
+Skills move into projects.
+
+04 Succeed
+
+Projects transform into measurable outcomes.
+
+BUILT-IN JUPYTER LABS
+
+Use the exact content.
+
+Create an animated SVG coding environment.
+
+Show:
+
+Code typing
+Notebook execution
+Data visualizations
+AI assistance
+Live code outputs
+
+No screenshots.
+
+Only SVG and GSAP animations.
+
+AI-POWERED TOOLS
+
+Use the exact content.
+
+Create an interactive AI hub.
+
+Center:
+
+Animated AI Core
+
+Around it:
+
+AI Tutor
+AI Quiz Generator
+AI Auto Grading
+AI Doubt Solver
+AI Content Assistant
+AI Learning Insights
+
+Hover interactions activate connections.
+
+SVG lines animate between features.
+
+MEASURABLE IMPACT
+
+Use exact metrics:
+
+80%
+40%
+3x
+5 min
+<$5
+
+Create:
+
+Count-up animations
+SVG graphs
+Circular progress indicators
+Floating data points
+TRAINING TYPES
+
+Instead of cards.
+
+Create a horizontally scrolling GSAP section.
+
+Each training type appears as an animated ecosystem node.
+
+CAREER DEVELOPMENT
+
+Create a learning-to-employment roadmap.
+
+Use the exact content.
+
+SVG pathway should draw itself as users scroll.
+
+INTEGRATIONS
+
+Do not use a logo grid.
+
+Create an animated network.
+
+Every integration appears as a connected node.
+
+Data flows between nodes continuously.
+
+SECURITY & COMPLIANCE
+
+Create an animated security architecture.
+
+Layers reveal as users scroll.
+
+SOC 2
+
+HIPAA
+
+ISO 27001
+
+MFA
+
+SSO
+
+Encryption
+
+All presented through SVG animations.
+
+FAQ
+
+Do not use normal accordions.
+
+Create a premium animated FAQ experience.
+
+Smooth opening transitions.
+
+GSAP height animations.
+
+Micro interactions.
+
+FINAL CTA
+
+Keep exact CTA content.
+
+Create a cinematic ending.
+
+All SVG nodes from previous sections reconnect into one giant ecosystem.
+
+Headline remains exactly as provided.
+
+Large animated background.
+
+Floating particles.
+
+Scroll-reactive motion.
+
+VISUAL REQUIREMENTS
+
+Mandatory:
+
+✅ Custom SVG illustrations
+
+✅ SVG path animations
+
+✅ SVG morphing
+
+✅ Interactive mouse effects
+
+✅ GSAP timelines
+
+✅ Pinned sections
+
+✅ Horizontal scroll storytelling
+
+✅ Animated counters
+
+✅ Animated diagrams
+
+✅ Motion paths
+
+✅ Scroll-triggered transformations
+
+✅ Magnetic buttons
+
+✅ Floating elements
+
+✅ Particle systems
+
+✅ Premium page transitions
+
+IMPORTANT
+
+The content document is final and approved.
+
+Preserve every word exactly as provided. Only elevate the visual experience, interactions, storytelling, scrolling behavior, SVG animations, and GSAP-driven motion. The website should feel like an interactive AI product showcase rather than a traditional LMS website
